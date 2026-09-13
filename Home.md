@@ -1,1 +1,4 @@
-Welcome to the Oixizardry109online wiki!
+# Welcome to the Oixizardry109online wiki!
+## おいィ？ざーどりぃ１０９オンライン（おいィ？ざーどりぃ・てんないん・おんらいん）とは、
+ファミコン版初代ウィザードリィクローンの、１０９人同時プレイのオンラインバトルロイヤルゲームである。
+
