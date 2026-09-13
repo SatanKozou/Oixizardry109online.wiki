@@ -46,7 +46,7 @@ Railswayを使用。
 
 ## デザインパターンなど
 ### 城・街の施設
-[ GameManager / TownStateManager ]
+`[ GameManager / TownStateManager ]
      │
      ├──► CastleState （城：勲章の授与、ゲームクリア判定）
      ├──► TavernState （酒場：パーティの結成・解散）
@@ -55,5 +55,6 @@ Railswayを使用。
      ├──► TempleState （寺院：カント寺院。蘇生・解病、寄付、灰・ロスト判定）
      ├──► TrainingState（訓練所：キャラ作成、名前変更、クラスチェンジ）
      └──► EdgeOfTownState（街外れ：迷宮への出発、セーブ、Play10nineメニュー）
+`
 * 設計のコツ： 各施設を ITownState というインターフェースで共通化します。画面の切り替えは StateManager.SwitchTo(NewState) で行います。これにより、商店から宿屋への移動などが綺麗にカプセル化されます。
 
